@@ -1,0 +1,311 @@
+{
+ "code": 200,
+ "status": {
+  "type": "status",
+  "url": "https://x.com/example_author_one/status/2000000000000000010",
+  "id": "2000000000000000010",
+  "text": "",
+  "raw_text": {
+   "text": "https://t.co/exampleEEE",
+   "display_text_range": [
+    0,
+    23
+   ],
+   "facets": []
+  },
+  "author": {
+   "name": "Ada Example",
+   "screen_name": "example_author_one",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1000000000000000001/example_200x200.jpg"
+  },
+  "created_timestamp": 1768146036,
+  "is_note_tweet": false,
+  "community_note": null,
+  "replying_to": null,
+  "media": {},
+  "article": {
+   "created_at": "2026-01-11T15:40:36.000Z",
+   "modified_at": "2026-01-11T15:40:36.000Z",
+   "id": "2000000000000000009",
+   "title": "Paper Maps and Phone Maps Compared",
+   "preview_text": "People keep asking me whether paper maps will be gone in ten years. I don't think so. For planning a long walk, a large sheet of paper on a table is still the best tool there is, and I expect that to",
+   "cover_media": {
+    "id": "RXhhbXBsZQ==",
+    "media_id": "2000000000000000008",
+    "media_info": {
+     "__typename": "ApiImage",
+     "original_img_height": 1530,
+     "original_img_url": "https://pbs.twimg.com/media/ExampleMap8.jpg",
+     "original_img_width": 2460
+    },
+    "media_key": "3_2000000000000000008"
+   },
+   "content": {
+    "blocks": [
+     {
+      "data": {},
+      "entityRanges": [],
+      "inlineStyleRanges": [],
+      "key": "aaaa1",
+      "text": "People keep asking me whether paper maps will be gone in ten years. I don't think so. For planning a long walk, a large sheet of paper on a table is still the best tool there is, and I expect that to hold for a good while.",
+      "type": "unstyled"
+     },
+     {
+      "data": {},
+      "entityRanges": [],
+      "inlineStyleRanges": [],
+      "key": "aaaa2",
+      "text": "Phones will keep getting better, though. Several makers now draw paths, water and shade on one screen, which used to take three sheets. (E.g., see the maps I went through in my longer comparison, if you'd like more detail.)",
+      "type": "unstyled"
+     },
+     {
+      "data": {},
+      "entityRanges": [
+       {
+        "key": 0,
+        "length": 1,
+        "offset": 0
+       }
+      ],
+      "inlineStyleRanges": [],
+      "key": "aaaa3",
+      "text": " ",
+      "type": "atomic"
+     },
+     {
+      "data": {},
+      "entityRanges": [],
+      "inlineStyleRanges": [],
+      "key": "aaaa4",
+      "text": "So what about maps that redraw themselves while you walk? They are attractive because they are cheap to make and never out of date. ",
+      "type": "unstyled"
+     }
+    ],
+    "entityMap": [
+     {
+      "key": "0",
+      "value": {
+       "data": {
+        "caption": "Two maps of the same valley (from https://maps.example.com/p/two-maps)",
+        "entityKey": "00000000-0000-4000-8000-000000000000",
+        "mediaItems": [
+         {
+          "localMediaId": "1",
+          "mediaCategory": "DraftTweetImage",
+          "mediaId": "2000000000000000001"
+         }
+        ]
+       },
+       "mutability": "Immutable",
+       "type": "MEDIA"
+      }
+     },
+     {
+      "key": "1",
+      "value": {
+       "data": {
+        "caption": "A map that redraws itself (from https://maps.example.com/p/moving-maps)",
+        "entityKey": "00000000-0000-4000-8000-000000000001",
+        "mediaItems": [
+         {
+          "localMediaId": "3",
+          "mediaCategory": "DraftTweetGif",
+          "mediaId": "2000000000000000003"
+         }
+        ]
+       },
+       "mutability": "Immutable",
+       "type": "MEDIA"
+      }
+     },
+     {
+      "key": "2",
+      "value": {
+       "data": {
+        "caption": "Annotated figure from a paper (https://arxiv.org/abs/2305.14314)",
+        "entityKey": "00000000-0000-4000-8000-000000000002",
+        "mediaItems": [
+         {
+          "localMediaId": "5",
+          "mediaCategory": "DraftTweetImage",
+          "mediaId": "2000000000000000005"
+         }
+        ]
+       },
+       "mutability": "Immutable",
+       "type": "MEDIA"
+      }
+     }
+    ]
+   },
+   "media_entities": [
+    {
+     "id": "RXhhbXBsZTE=",
+     "media_id": "2000000000000000001",
+     "media_info": {
+      "__typename": "ApiImage",
+      "original_img_height": 1530,
+      "original_img_url": "https://pbs.twimg.com/media/ExampleMap1.jpg",
+      "original_img_width": 2460
+     },
+     "media_key": "3_2000000000000000001"
+    }
+   ]
+  }
+ },
+ "thread": [
+  {
+   "type": "status",
+   "url": "https://x.com/example_author_one/status/2000000000000000010",
+   "id": "2000000000000000010",
+   "text": "",
+   "raw_text": {
+    "text": "https://t.co/exampleEEE",
+    "display_text_range": [
+     0,
+     23
+    ],
+    "facets": []
+   },
+   "author": {
+    "name": "Ada Example",
+    "screen_name": "example_author_one",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1000000000000000001/example_200x200.jpg"
+   },
+   "created_timestamp": 1768146036,
+   "is_note_tweet": false,
+   "community_note": null,
+   "replying_to": null,
+   "media": {},
+   "article": {
+    "created_at": "2026-01-11T15:40:36.000Z",
+    "modified_at": "2026-01-11T15:40:36.000Z",
+    "id": "2000000000000000009",
+    "title": "Paper Maps and Phone Maps Compared",
+    "preview_text": "People keep asking me whether paper maps will be gone in ten years. I don't think so. For planning a long walk, a large sheet of paper on a table is still the best tool there is, and I expect that to",
+    "cover_media": {
+     "id": "RXhhbXBsZQ==",
+     "media_id": "2000000000000000008",
+     "media_info": {
+      "__typename": "ApiImage",
+      "original_img_height": 1530,
+      "original_img_url": "https://pbs.twimg.com/media/ExampleMap8.jpg",
+      "original_img_width": 2460
+     },
+     "media_key": "3_2000000000000000008"
+    },
+    "content": {
+     "blocks": [
+      {
+       "data": {},
+       "entityRanges": [],
+       "inlineStyleRanges": [],
+       "key": "aaaa1",
+       "text": "People keep asking me whether paper maps will be gone in ten years. I don't think so. For planning a long walk, a large sheet of paper on a table is still the best tool there is, and I expect that to hold for a good while.",
+       "type": "unstyled"
+      },
+      {
+       "data": {},
+       "entityRanges": [],
+       "inlineStyleRanges": [],
+       "key": "aaaa2",
+       "text": "Phones will keep getting better, though. Several makers now draw paths, water and shade on one screen, which used to take three sheets. (E.g., see the maps I went through in my longer comparison, if you'd like more detail.)",
+       "type": "unstyled"
+      },
+      {
+       "data": {},
+       "entityRanges": [
+        {
+         "key": 0,
+         "length": 1,
+         "offset": 0
+        }
+       ],
+       "inlineStyleRanges": [],
+       "key": "aaaa3",
+       "text": " ",
+       "type": "atomic"
+      },
+      {
+       "data": {},
+       "entityRanges": [],
+       "inlineStyleRanges": [],
+       "key": "aaaa4",
+       "text": "So what about maps that redraw themselves while you walk? They are attractive because they are cheap to make and never out of date. ",
+       "type": "unstyled"
+      }
+     ],
+     "entityMap": [
+      {
+       "key": "0",
+       "value": {
+        "data": {
+         "caption": "Two maps of the same valley (from https://maps.example.com/p/two-maps)",
+         "entityKey": "00000000-0000-4000-8000-000000000000",
+         "mediaItems": [
+          {
+           "localMediaId": "1",
+           "mediaCategory": "DraftTweetImage",
+           "mediaId": "2000000000000000001"
+          }
+         ]
+        },
+        "mutability": "Immutable",
+        "type": "MEDIA"
+       }
+      },
+      {
+       "key": "1",
+       "value": {
+        "data": {
+         "caption": "A map that redraws itself (from https://maps.example.com/p/moving-maps)",
+         "entityKey": "00000000-0000-4000-8000-000000000001",
+         "mediaItems": [
+          {
+           "localMediaId": "3",
+           "mediaCategory": "DraftTweetGif",
+           "mediaId": "2000000000000000003"
+          }
+         ]
+        },
+        "mutability": "Immutable",
+        "type": "MEDIA"
+       }
+      },
+      {
+       "key": "2",
+       "value": {
+        "data": {
+         "caption": "Annotated figure from a paper (https://arxiv.org/abs/2305.14314)",
+         "entityKey": "00000000-0000-4000-8000-000000000002",
+         "mediaItems": [
+          {
+           "localMediaId": "5",
+           "mediaCategory": "DraftTweetImage",
+           "mediaId": "2000000000000000005"
+          }
+         ]
+        },
+        "mutability": "Immutable",
+        "type": "MEDIA"
+       }
+      }
+     ]
+    },
+    "media_entities": [
+     {
+      "id": "RXhhbXBsZTE=",
+      "media_id": "2000000000000000001",
+      "media_info": {
+       "__typename": "ApiImage",
+       "original_img_height": 1530,
+       "original_img_url": "https://pbs.twimg.com/media/ExampleMap1.jpg",
+       "original_img_width": 2460
+      },
+      "media_key": "3_2000000000000000001"
+     }
+    ]
+   }
+  }
+ ]
+}

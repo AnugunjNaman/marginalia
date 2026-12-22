@@ -1,0 +1,325 @@
+{
+  "fill-specializations" : [
+    {
+      "value" : {
+        "linear-gradient" : [
+          "srgb:0.92549,0.25882,0.21569,1.00000",
+          "srgb:0.69020,0.10196,0.10196,1.00000"
+        ]
+      }
+    },
+    {
+      "appearance" : "dark",
+      "value" : {
+        "linear-gradient" : [
+          "srgb:0.78824,0.20000,0.16863,1.00000",
+          "srgb:0.49412,0.07059,0.07059,1.00000"
+        ]
+      }
+    }
+  ],
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:1.00000,1.00000,1.00000,1.00000",
+                  "srgb:1.00000,1.00000,1.00000,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:1.00000,1.00000,1.00000,1.00000",
+                  "srgb:0.95686,0.95686,0.96078,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "tinted",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:1.00000,1.00000,1.00000,1.00000",
+                  "srgb:1.00000,1.00000,1.00000,1.00000"
+                ]
+              }
+            }
+          ],
+          "glass" : true,
+          "image-name-specializations" : [
+            {
+              "value" : "5-hand.svg"
+            },
+            {
+              "appearance" : "dark",
+              "value" : "5-stroke.svg"
+            },
+            {
+              "appearance" : "tinted",
+              "value" : "5-stroke.svg"
+            }
+          ],
+          "name" : "5-hand"
+        }
+      ],
+      "name" : "Handwriting",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.34999999999999998
+      },
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0.5
+      }
+    },
+    {
+      "layers" : [
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.22745,0.22745,0.25098,1.00000",
+                  "srgb:0.07843,0.07843,0.08627,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:1.00000,1.00000,1.00000,1.00000",
+                  "srgb:0.92941,0.92941,0.94118,1.00000"
+                ]
+              }
+            }
+          ],
+          "glass" : true,
+          "hidden-specializations" : [
+            {
+              "value" : false
+            },
+            {
+              "appearance" : "dark",
+              "value" : true
+            },
+            {
+              "appearance" : "tinted",
+              "value" : true
+            }
+          ],
+          "image-name" : "4-line.svg",
+          "name" : "4-line"
+        },
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.78431,0.78039,0.75686,1.00000",
+                  "srgb:0.74118,0.73725,0.70980,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.40000,0.40000,0.43137,1.00000",
+                  "srgb:0.33333,0.33333,0.36078,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "tinted",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:1.00000,1.00000,1.00000,0.50000",
+                  "srgb:1.00000,1.00000,1.00000,0.50000"
+                ]
+              }
+            }
+          ],
+          "glass" : false,
+          "image-name" : "3-words.svg",
+          "name" : "3-words"
+        }
+      ],
+      "name" : "Text",
+      "shadow" : {
+        "kind" : "none",
+        "opacity" : 0
+      },
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0.5
+      }
+    },
+    {
+      "layers" : [
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:1.00000,1.00000,1.00000,1.00000",
+                  "srgb:0.95686,0.95294,0.93333,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.16471,0.16471,0.18431,1.00000",
+                  "srgb:0.09412,0.09412,0.10588,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "tinted",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:1.00000,1.00000,1.00000,0.20000",
+                  "srgb:1.00000,1.00000,1.00000,0.12000"
+                ]
+              }
+            }
+          ],
+          "glass" : true,
+          "image-name" : "2-page.svg",
+          "name" : "2-page"
+        }
+      ],
+      "name" : "Page",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0.5
+      }
+    },
+    {
+      "layers" : [
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.98039,0.94510,0.93333,1.00000",
+                  "srgb:0.92157,0.85490,0.83529,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.29020,0.29020,0.31765,1.00000",
+                  "srgb:0.20392,0.20392,0.22745,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "tinted",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.47059,0.47059,0.47059,1.00000",
+                  "srgb:0.40000,0.40000,0.40000,1.00000"
+                ]
+              }
+            }
+          ],
+          "glass" : false,
+          "image-name" : "1c-sheet.svg",
+          "name" : "1c-sheet"
+        },
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.92157,0.82745,0.80784,1.00000",
+                  "srgb:0.83529,0.69412,0.67059,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.21961,0.21961,0.24314,1.00000",
+                  "srgb:0.15686,0.15686,0.17647,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "tinted",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.36078,0.36078,0.36078,1.00000",
+                  "srgb:0.30588,0.30588,0.30588,1.00000"
+                ]
+              }
+            }
+          ],
+          "glass" : false,
+          "image-name" : "1b-sheet.svg",
+          "name" : "1b-sheet"
+        },
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.82745,0.64314,0.61569,1.00000",
+                  "srgb:0.69804,0.49412,0.46667,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.15686,0.15686,0.17647,1.00000",
+                  "srgb:0.10980,0.10980,0.12549,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "tinted",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.26667,0.26667,0.26667,1.00000",
+                  "srgb:0.22745,0.22745,0.22745,1.00000"
+                ]
+              }
+            }
+          ],
+          "glass" : false,
+          "image-name" : "1a-sheet.svg",
+          "name" : "1a-sheet"
+        }
+      ],
+      "name" : "Pages Below",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.29999999999999999
+      },
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "squares" : "shared"
+  }
+}

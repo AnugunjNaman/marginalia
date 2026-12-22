@@ -1,0 +1,15 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+.env
+
+# Made by `xcodegen generate`
+*.xcodeproj/
+App/iOS/Info.plist
+App/macOS/Info.plist
+ShareExtension/Info.plist
+
+# Your own Apple team
+Config/Local.xcconfig

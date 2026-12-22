@@ -1,0 +1,435 @@
+{
+ "code": 200,
+ "status": {
+  "type": "status",
+  "url": "https://x.com/example_author_one/status/1000000000000000003",
+  "id": "1000000000000000003",
+  "text": "2/ These two, [1] https://arxiv.org/abs/2205.11916 and [2] https://arxiv.org/abs/2211.01910 , show that the wording of a prompt changes the \"route\" a model takes to its answer.",
+  "raw_text": {
+   "text": "2/ These two, [1] https://t.co/exampleBBB and [2] https://t.co/exampleCCC , show that the wording of a prompt changes the \"route\" a model takes to its answer. https://t.co/photo00003",
+   "display_text_range": [
+    0,
+    158
+   ],
+   "facets": [
+    {
+     "type": "url",
+     "indices": [
+      18,
+      41
+     ],
+     "original": "https://t.co/exampleBBB",
+     "replacement": "https://arxiv.org/abs/2205.11916",
+     "display": "arxiv.org/abs/2205.11916"
+    },
+    {
+     "type": "url",
+     "indices": [
+      50,
+      73
+     ],
+     "original": "https://t.co/exampleCCC",
+     "replacement": "https://arxiv.org/abs/2211.01910",
+     "display": "arxiv.org/abs/2211.01910"
+    },
+    {
+     "type": "media",
+     "indices": [
+      159,
+      182
+     ],
+     "id": "10000000000000000030",
+     "display": "pic.x.com/photo00003",
+     "original": "https://t.co/photo00003",
+     "replacement": "https://x.com/example_author_one/status/1000000000000000003/photo/1"
+    }
+   ]
+  },
+  "author": {
+   "name": "Ada Example",
+   "screen_name": "example_author_one",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1000000000000000001/example_200x200.jpg"
+  },
+  "created_timestamp": 1676829363,
+  "is_note_tweet": false,
+  "community_note": null,
+  "replying_to": {
+   "screen_name": "example_author_one",
+   "status": "1000000000000000002",
+   "url": "https://x.com/example_author_one/status/1000000000000000002",
+   "profile_url": "https://x.com/example_author_one"
+  },
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "10000000000000000030",
+     "url": "https://pbs.twimg.com/media/ExampleTable.jpg?name=orig",
+     "width": 2348,
+     "height": 1178
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "10000000000000000030",
+     "url": "https://pbs.twimg.com/media/ExampleTable.jpg?name=orig",
+     "width": 2348,
+     "height": 1178
+    }
+   ]
+  }
+ },
+ "thread": [
+  {
+   "type": "status",
+   "url": "https://x.com/example_author_one/status/1000000000000000009",
+   "id": "1000000000000000009",
+   "text": "7/ A longer example, shared by someone else https://x.com/example_author_two/status/999999999999999993?lang=en sets the scene in plain words: who is speaking, what they know, what they don't, and what to do next.",
+   "raw_text": {
+    "text": "7/ A longer example, shared by someone else https://t.co/exampleDDD sets the scene in plain words: who is speaking, what they know, what they don't, and what to do next. https://t.co/photo00009",
+    "display_text_range": [
+     0,
+     169
+    ],
+    "facets": [
+     {
+      "type": "url",
+      "indices": [
+       44,
+       67
+      ],
+      "original": "https://t.co/exampleDDD",
+      "replacement": "https://x.com/example_author_two/status/999999999999999993?lang=en",
+      "display": "x.com/example_author…"
+     },
+     {
+      "type": "media",
+      "indices": [
+       170,
+       193
+      ],
+      "id": "10000000000000000090",
+      "display": "pic.x.com/photo00009",
+      "original": "https://t.co/photo00009",
+      "replacement": "https://x.com/example_author_one/status/1000000000000000009/photo/1"
+     }
+    ]
+   },
+   "author": {
+    "name": "Ada Example",
+    "screen_name": "example_author_one",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1000000000000000001/example_200x200.jpg"
+   },
+   "created_timestamp": 1676829365,
+   "is_note_tweet": false,
+   "community_note": null,
+   "replying_to": {
+    "screen_name": "example_author_one",
+    "status": "1000000000000000008",
+    "url": "https://x.com/example_author_one/status/1000000000000000008",
+    "profile_url": "https://x.com/example_author_one"
+   },
+   "media": {
+    "all": [
+     {
+      "type": "photo",
+      "id": "10000000000000000090",
+      "url": "https://pbs.twimg.com/media/ExampleRules.jpg?name=orig",
+      "width": 1552,
+      "height": 1154
+     }
+    ],
+    "photos": [
+     {
+      "type": "photo",
+      "id": "10000000000000000090",
+      "url": "https://pbs.twimg.com/media/ExampleRules.jpg?name=orig",
+      "width": 1552,
+      "height": 1154
+     }
+    ]
+   },
+   "quote": {
+    "type": "status",
+    "url": "https://x.com/example_author_two/status/999999999999999993",
+    "id": "999999999999999993",
+    "text": "\"[This page] is a list of house rules for a library assistant. It is kind and brief, and it never makes up a book.\"",
+    "raw_text": {
+     "text": "\"[This page] is a list of house rules for a library assistant. It is kind and brief, and it never makes up a book.\" https://t.co/photo99993",
+     "display_text_range": [
+      0,
+      115
+     ],
+     "facets": [
+      {
+       "type": "media",
+       "indices": [
+        116,
+        139
+       ],
+       "id": "9999999999999999930",
+       "display": "pic.x.com/photo99993",
+       "original": "https://t.co/photo99993",
+       "replacement": "https://x.com/example_author_two/status/999999999999999993/photo/1"
+      },
+      {
+       "type": "media",
+       "indices": [
+        116,
+        139
+       ],
+       "id": "9999999999999999931",
+       "display": "pic.x.com/photo99993",
+       "original": "https://t.co/photo99993",
+       "replacement": "https://x.com/example_author_two/status/999999999999999993/photo/2"
+      },
+      {
+       "type": "media",
+       "indices": [
+        116,
+        139
+       ],
+       "id": "9999999999999999932",
+       "display": "pic.x.com/photo99993",
+       "original": "https://t.co/photo99993",
+       "replacement": "https://x.com/example_author_two/status/999999999999999993/photo/3"
+      }
+     ]
+    },
+    "author": {
+     "name": "Bo Example",
+     "screen_name": "example_author_two",
+     "avatar_url": "https://pbs.twimg.com/profile_images/1000000000000000001/example_200x200.jpg"
+    },
+    "created_timestamp": 1675945242,
+    "is_note_tweet": false,
+    "community_note": null,
+    "replying_to": null,
+    "media": {
+     "all": [
+      {
+       "type": "photo",
+       "id": "9999999999999999930",
+       "url": "https://pbs.twimg.com/media/ExampleRulesOne.jpg?name=orig",
+       "width": 888,
+       "height": 1500
+      },
+      {
+       "type": "photo",
+       "id": "9999999999999999931",
+       "url": "https://pbs.twimg.com/media/ExampleRulesTwo.jpg?name=orig",
+       "width": 890,
+       "height": 1194
+      },
+      {
+       "type": "photo",
+       "id": "9999999999999999932",
+       "url": "https://pbs.twimg.com/media/ExampleRulesThree.jpg?name=orig",
+       "width": 866,
+       "height": 244
+      }
+     ],
+     "photos": [
+      {
+       "type": "photo",
+       "id": "9999999999999999930",
+       "url": "https://pbs.twimg.com/media/ExampleRulesOne.jpg?name=orig",
+       "width": 888,
+       "height": 1500
+      },
+      {
+       "type": "photo",
+       "id": "9999999999999999931",
+       "url": "https://pbs.twimg.com/media/ExampleRulesTwo.jpg?name=orig",
+       "width": 890,
+       "height": 1194
+      },
+      {
+       "type": "photo",
+       "id": "9999999999999999932",
+       "url": "https://pbs.twimg.com/media/ExampleRulesThree.jpg?name=orig",
+       "width": 866,
+       "height": 244
+      }
+     ]
+    }
+   }
+  },
+  {
+   "type": "status",
+   "url": "https://x.com/example_author_one/status/1000000000000000003",
+   "id": "1000000000000000003",
+   "text": "2/ These two, [1] https://arxiv.org/abs/2205.11916 and [2] https://arxiv.org/abs/2211.01910 , show that the wording of a prompt changes the \"route\" a model takes to its answer.",
+   "raw_text": {
+    "text": "2/ These two, [1] https://t.co/exampleBBB and [2] https://t.co/exampleCCC , show that the wording of a prompt changes the \"route\" a model takes to its answer. https://t.co/photo00003",
+    "display_text_range": [
+     0,
+     158
+    ],
+    "facets": [
+     {
+      "type": "url",
+      "indices": [
+       18,
+       41
+      ],
+      "original": "https://t.co/exampleBBB",
+      "replacement": "https://arxiv.org/abs/2205.11916",
+      "display": "arxiv.org/abs/2205.11916"
+     },
+     {
+      "type": "url",
+      "indices": [
+       50,
+       73
+      ],
+      "original": "https://t.co/exampleCCC",
+      "replacement": "https://arxiv.org/abs/2211.01910",
+      "display": "arxiv.org/abs/2211.01910"
+     },
+     {
+      "type": "media",
+      "indices": [
+       159,
+       182
+      ],
+      "id": "10000000000000000030",
+      "display": "pic.x.com/photo00003",
+      "original": "https://t.co/photo00003",
+      "replacement": "https://x.com/example_author_one/status/1000000000000000003/photo/1"
+     }
+    ]
+   },
+   "author": {
+    "name": "Ada Example",
+    "screen_name": "example_author_one",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1000000000000000001/example_200x200.jpg"
+   },
+   "created_timestamp": 1676829363,
+   "is_note_tweet": false,
+   "community_note": null,
+   "replying_to": {
+    "screen_name": "example_author_one",
+    "status": "1000000000000000002",
+    "url": "https://x.com/example_author_one/status/1000000000000000002",
+    "profile_url": "https://x.com/example_author_one"
+   },
+   "media": {
+    "all": [
+     {
+      "type": "photo",
+      "id": "10000000000000000030",
+      "url": "https://pbs.twimg.com/media/ExampleTable.jpg?name=orig",
+      "width": 2348,
+      "height": 1178
+     }
+    ],
+    "photos": [
+     {
+      "type": "photo",
+      "id": "10000000000000000030",
+      "url": "https://pbs.twimg.com/media/ExampleTable.jpg?name=orig",
+      "width": 2348,
+      "height": 1178
+     }
+    ]
+   }
+  },
+  {
+   "type": "status",
+   "url": "https://x.com/example_author_one/status/1000000000000000002",
+   "id": "1000000000000000002",
+   "text": "People asked for sources, so here are the papers behind that post.\n1/ A model can pick up a task from a few examples in its prompt  https://arxiv.org/abs/2005.14165",
+   "raw_text": {
+    "text": "People asked for sources, so here are the papers behind that post.\n1/ A model can pick up a task from a few examples in its prompt  https://t.co/exampleAAA https://t.co/photo00002",
+    "display_text_range": [
+     0,
+     155
+    ],
+    "facets": [
+     {
+      "type": "url",
+      "indices": [
+       132,
+       155
+      ],
+      "original": "https://t.co/exampleAAA",
+      "replacement": "https://arxiv.org/abs/2005.14165",
+      "display": "arxiv.org/abs/2005.14165"
+     },
+     {
+      "type": "media",
+      "indices": [
+       156,
+       179
+      ],
+      "id": "10000000000000000020",
+      "display": "pic.x.com/photo00002",
+      "original": "https://t.co/photo00002",
+      "replacement": "https://x.com/example_author_one/status/1000000000000000002/photo/1"
+     }
+    ]
+   },
+   "author": {
+    "name": "Ada Example",
+    "screen_name": "example_author_one",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1000000000000000001/example_200x200.jpg"
+   },
+   "created_timestamp": 1676829362,
+   "is_note_tweet": false,
+   "community_note": null,
+   "replying_to": {
+    "screen_name": "example_author_one",
+    "status": "1000000000000000001",
+    "url": "https://x.com/example_author_one/status/1000000000000000001",
+    "profile_url": "https://x.com/example_author_one"
+   },
+   "media": {
+    "all": [
+     {
+      "type": "photo",
+      "id": "10000000000000000020",
+      "url": "https://pbs.twimg.com/media/ExampleChart.jpg?name=orig",
+      "width": 1460,
+      "height": 832
+     }
+    ],
+    "photos": [
+     {
+      "type": "photo",
+      "id": "10000000000000000020",
+      "url": "https://pbs.twimg.com/media/ExampleChart.jpg?name=orig",
+      "width": 1460,
+      "height": 832
+     }
+    ]
+   }
+  },
+  {
+   "type": "status",
+   "url": "https://x.com/example_author_one/status/1000000000000000001",
+   "id": "1000000000000000001",
+   "text": "The best way to learn a language is to be misunderstood in it",
+   "raw_text": {
+    "text": "The best way to learn a language is to be misunderstood in it",
+    "display_text_range": [
+     0,
+     61
+    ],
+    "facets": []
+   },
+   "author": {
+    "name": "Ada Example",
+    "screen_name": "example_author_one",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1000000000000000001/example_200x200.jpg"
+   },
+   "created_timestamp": 1674591258,
+   "is_note_tweet": false,
+   "community_note": null,
+   "replying_to": null,
+   "media": {}
+  }
+ ],
+ "author": null
+}

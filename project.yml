@@ -1,0 +1,112 @@
+name: Marginalia
+options:
+  bundleIdPrefix: me.anugunj
+  deploymentTarget: { iOS: "26.0", macOS: "26.0" }
+  createIntermediateGroups: true
+configFiles:
+  Debug: Config/App.xcconfig
+  Release: Config/App.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+packages:
+  MarginaliaCore: { path: Packages/MarginaliaCore }
+  MarginaliaUI: { path: Packages/MarginaliaUI }
+  MarginaliaAI: { path: Packages/MarginaliaAI }
+  MarginaliaEngine: { path: Packages/MarginaliaEngine }
+  MarginaliaSources: { path: Packages/MarginaliaSources }
+  MarginaliaStore: { path: Packages/MarginaliaStore }
+targets:
+  Marginalia-macOS:
+    type: application
+    platform: macOS
+    sources: [App/Shared, App/macOS]
+    settings:
+      base:
+        PRODUCT_NAME: Marginalia
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_ID)
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: App/macOS/Info.plist
+      properties:
+        CFBundleDisplayName: Marginalia
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.productivity
+        NSMicrophoneUsageDescription: Marginalia records your voice when you talk through an idea.
+        NSSpeechRecognitionUsageDescription: Marginalia can turn your recording into text on this device.
+    dependencies: &deps
+      - package: MarginaliaCore
+      - package: MarginaliaUI
+        products: [DesignSystem, AppState, LibraryUI, StudioUI]
+      - package: MarginaliaAI
+      - package: MarginaliaEngine
+      - package: MarginaliaSources
+      - package: MarginaliaStore
+  Marginalia-iOS:
+    type: application
+    platform: iOS
+    sources: [App/Shared, App/iOS, ShareExtension/SharedInbox.swift]
+    settings:
+      base:
+        PRODUCT_NAME: Marginalia
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_ID).ios
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_ENTITLEMENTS: App/iOS/Marginalia-iOS.entitlements
+    info:
+      path: App/iOS/Info.plist
+      properties:
+        CFBundleDisplayName: Marginalia
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: { UIColorName: LaunchBackground }
+        # audio: continue voice recording when locked; processing: finish summaries in background.
+        UIBackgroundModes: [audio, processing]
+        BGTaskSchedulerPermittedIdentifiers: [$(PRODUCT_BUNDLE_IDENTIFIER).finish]
+        AppGroup: group.$(APP_ID)
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        NSMicrophoneUsageDescription: Marginalia records your voice when you talk through an idea.
+        NSSpeechRecognitionUsageDescription: Marginalia can turn your recording into text on this device.
+    dependencies:
+      - package: MarginaliaCore
+      - package: MarginaliaUI
+        products: [DesignSystem, AppState, LibraryUI, StudioUI]
+      - package: MarginaliaAI
+      - package: MarginaliaEngine
+      - package: MarginaliaSources
+      - package: MarginaliaStore
+      - target: Marginalia-Share
+  Marginalia-Share:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: ShareExtension
+        excludes: ["*.entitlements"]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_ID).ios.share
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_ENTITLEMENTS: ShareExtension/ShareExtension.entitlements
+    info:
+      path: ShareExtension/Info.plist
+      properties:
+        CFBundleDisplayName: Marginalia
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        AppGroup: group.$(APP_ID)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShareViewController
+          NSExtensionAttributes:
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsWebURLWithMaxCount: 1
+              NSExtensionActivationSupportsWebPageWithMaxCount: 1
+              NSExtensionActivationSupportsText: true
+    dependencies:
+      - package: MarginaliaCore

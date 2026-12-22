@@ -1,0 +1,12 @@
+// Override signing in Config/Local.xcconfig (gitignored):
+//
+//     DEVELOPMENT_TEAM = ABCDE12345
+//     APP_ID = com.example.marginalia
+//     CODE_SIGN_IDENTITY = Apple Development
+//
+// Ad-hoc signing (`-`) works for local macOS builds only; iOS requires a team and unique APP_ID.
+
+APP_ID = me.anugunj.marginalia
+CODE_SIGN_IDENTITY = -
+
+#include? "Local.xcconfig"
